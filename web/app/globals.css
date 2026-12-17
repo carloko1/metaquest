@@ -1,0 +1,32 @@
+:root {
+  --paper: #f5f3ee;
+  --ink: #14202e;
+  --muted: #5b6672;
+  --line: #d9d4c8;
+  --safety: #f2a900;
+  --ok: #1f7a4d;
+  --bad: #b3261e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, sans-serif; }
+a { color: inherit; }
+.shell { max-width: 1080px; margin: 0 auto; padding: 24px; }
+.top { display: flex; gap: 20px; align-items: center; border-bottom: 3px solid var(--safety); padding-bottom: 12px; margin-bottom: 24px; }
+.top strong { font-size: 18px; }
+.top nav { display: flex; gap: 16px; font-size: 14px; }
+.kicker { font: 600 11px/1 ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 16px 0 28px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 16px; }
+.card .num { font-size: 32px; font-weight: 700; font-variant-numeric: tabular-nums; }
+table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 14px; }
+th { font: 600 11px ui-monospace, monospace; text-transform: uppercase; color: var(--muted); }
+.mono { font-family: ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.pill { font: 600 11px ui-monospace, monospace; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; }
+.pill.ok { background: #e2f3ea; color: var(--ok); }
+.pill.bad { background: #fbe4e2; color: var(--bad); }
+.btn { background: var(--ink); color: #fff; border: 0; border-radius: 6px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
+.btn.cta { background: var(--safety); color: var(--ink); }
+input { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 6px; margin: 6px 0 14px; font-size: 15px; }
+.code { font: 700 48px ui-monospace, monospace; letter-spacing: .2em; }
+.error { color: var(--bad); font-size: 14px; }

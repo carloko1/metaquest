@@ -1,0 +1,10 @@
+{
+  "code": "epp-basico",
+  "title": "Colocacion de EPP basico",
+  "module": "ppe_donning",
+  "pass_score": 80,
+  "task": "Trabajo general en planta con ruido y proyeccion de particulas",
+  "items": ["casco", "lentes", "protector_auditivo", "chaleco", "guantes", "guantes_latex", "arnes"],
+  "expected_order": ["chaleco", "casco", "lentes", "protector_auditivo", "guantes"],
+  "forbidden_items": ["guantes_latex", "arnes"]
+}

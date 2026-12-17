@@ -1,0 +1,22 @@
+# Node
+node_modules/
+.next/
+.env
+.env.local
+npm-debug.log*
+
+# Unity
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Bb]uilds/
+unity/[Ll]ogs/
+unity/[Uu]serSettings/
+unity/*.csproj
+unity/*.sln
+unity/*.apk
+unity/*.aab
+
+# OS
+.DS_Store

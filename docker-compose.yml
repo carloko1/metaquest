@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: mq_postgres
+    environment:
+      POSTGRES_USER: mq_user
+      POSTGRES_PASSWORD: mq_dev_password
+      POSTGRES_DB: metaquest
+    ports:
+      - "5433:5432"
+    volumes:
+      - mq_pgdata:/var/lib/postgresql/data
+
+volumes:
+  mq_pgdata:

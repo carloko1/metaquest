@@ -1,0 +1,13 @@
+{
+  "code": "riesgos-planta",
+  "title": "Deteccion de riesgos en planta",
+  "module": "hazard_hunt",
+  "pass_score": 70,
+  "time_limit_seconds": 120,
+  "hazards": [
+    {"id": "derrame", "label": "Derrame de liquido en el piso", "placement": "floor"},
+    {"id": "cable_expuesto", "label": "Cable electrico expuesto", "placement": "wall"},
+    {"id": "extintor_bloqueado", "label": "Extintor obstruido", "placement": "wall"},
+    {"id": "carga_suspendida", "label": "Carga suspendida sin senalizar", "placement": "ceiling"}
+  ]
+}
